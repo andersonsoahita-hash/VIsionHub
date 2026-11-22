@@ -1,9 +1,11 @@
 # VisionHub by Stephen
 
-Outil d'aide à la décision pour tester un projet d'entreprise avant de dépenser : idée, preuves, chiffres, risques, simulateur de marché, validation sur 7 dimensions, rapport.
+Simulateur de réalité pour tester une idée d'activité avant de dépenser : chiffrer, tester, décider.
 
-- Application en un seul fichier : `index.html` (aucune installation, les données restent dans le navigateur).
-- Idées d'entreprise pour étudiants malgaches (moins de 1 000 000 Ar) selon le budget.
-- Bouton « Envoyer vers le Suivi » : copie le projet complet pour l'importer dans [VisionHub Suivi](https://github.com/andersonsoahita-hash/VisionHub-Suivi).
+- Application en un seul fichier : `index.html` (aucune installation, aucun compte, les données restent dans le navigateur).
+- 209 idées chiffrées, classées par palier de capital, pour Madagascar (ariary) et l'Europe (euro).
+- Moteur de réalisme (saisons, creux de trésorerie, chocs), coûts par nature et seuil de rentabilité, statut et impôt, scénarios, simulateur de marché, rapport en 7 dimensions.
+- Français, anglais et malagasy ; ordinateur et mobile ; thème clair et sombre.
+- Bouton « Copier pour le Suivi » : envoie le projet validé vers VisionHub Suivi (application séparée).
 
-Les chiffres des exemples sont des estimations de départ, à vérifier avec de vrais prix. Le plan ne prédit pas le succès.
+Les chiffres des exemples sont des estimations de départ, à vérifier avec de vrais prix et de vrais clients. L'application ne prédit pas le succès.
